@@ -1,0 +1,10 @@
+[
+  {
+    "name": "theme info",
+    "theme_name": "Theme from scratch",
+    "theme_author": "Yoonjeong Choi",
+    "theme_version": "1.0.0",
+    "theme documentation_url": "https://github.com/Shopify/shopify-cli",
+    "theme_support_url": "https://github.com/Shopify/shopify-cli/issues"
+  }
+]
